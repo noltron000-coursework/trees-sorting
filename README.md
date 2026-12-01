@@ -1,3 +1,5 @@
+[![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.md)
+
 # Trees &amp; Sorting
 ## Cloning Repo
 There are a few steps you need to do when you clone the repo:
